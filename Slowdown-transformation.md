@@ -1,0 +1,1 @@
+In this article we want to present a new transformation between two spaces with different distance vectors between them. 
